@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🔗Tạo Link Shoppe</title>
+    <link rel="icon" type="image/jpeg" href="logo.jpg">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="blob-c">
+        <div class="shape-blob"></div>
+        <div class="shape-blob one"></div>
+        <div class="shape-blob two"></div>
+    </div>
+
+    <div class="container">
+        <header class="header">
+            <div class="logo-icon"><i class="fa-solid fa-bolt-lightning"></i></div>
+            <h1><span> Tạo link Shoppe</span></h1>
+            <p class="subtitle">
+                <img src="logo.jpg" alt="Logo" class="subtitle-logo">
+                magiamgia0dong.shpee.cc
+            </p>
+        </header>
+
+        <main class="main-card">
+            <div class="input-section">
+                <label for="originalLink"><i class="fa-solid fa-link"></i> Nhập link Shopee của bạn</label>
+                <div class="input-wrapper">
+                    <input type="text" id="originalLink" placeholder="Dán link sản phẩm tại đây..." autocomplete="off">
+                </div>
+            </div>
+
+            <button id="generateBtn" class="btn-generate">
+                <span>🚀 Tạo Link Shoppe </span>
+            </button>
+
+            <div id="result" class="result-card hidden">
+                <label><i class="fa-solid fa-check-circle"></i> Link của bạn đã sẵn sàng:</label>
+                <div class="output-group">
+                    <input type="text" id="affiliateLink" readonly>
+                    <button id="copyBtn" class="btn-copy">
+                        <i class="fa-regular fa-copy"></i> Sao chép
+                    </button>
+                </div>
+                <div id="copySuccess" class="toast hidden">🎉 Đã sao chép vào bộ nhớ tạm!</div>
+                <div id="linkComparison" class="hidden"></div>
+            </div>
+        </main>
+
+        <section class="steps-section">
+            <div class="step-item">
+                <div class="step-num">1</div>
+                <p>Dán link</p>
+            </div>
+            <div class="step-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+            <div class="step-item">
+                <div class="step-num">2</div>
+                <p>Thêm tracking</p>
+            </div>
+            <div class="step-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+            <div class="step-item">
+                <div class="step-num">3</div>
+                <p>Chia sẻ</p>
+            </div>
+        </section>
+
+        <section class="instructions-section">
+            <div class="instructions-card">
+                <h3><i class="fa-solid fa-circle-info"></i> Hướng dẫn nhận mã</h3>
+                <ol class="instructions-list">
+                    <li>
+                        <span class="step-icon">1️⃣</span>
+                        <span>Sau khi tạo link, nhấn <strong>Copy Link</strong></span>
+                    </li>
+                    <li>
+                        <span class="step-icon">2️⃣</span>
+                        <span>Dán link dưới bình luận <strong>bài đăng này</strong></span>
+                    </li>
+                    <li>
+                        <span class="step-icon">3️⃣</span>
+                        <span>Click vào link để mở Shopee sẽ <strong>nhận được mã</strong></span>
+                    </li>
+                </ol>
+            </div>
+
+            <a href="
+https://www.facebook.com/groups/886108837421294/posts/948489327849911" target="_blank" class="facebook-post-btn">
+                <i class="fa-brands fa-facebook"></i>
+                <span>Đến bài đăng Facebook</span>
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </section>
+
+        <section class="voucher-section">
+            <div class="voucher-card">
+                <div class="voucher-badge">🎁 Ưu đãi đặc biệt</div>
+                <img src="voucher_facebook.jpg" alt="Voucher Facebook" class="voucher-image">
+                <div class="voucher-overlay">
+                    <p>Nhận voucher giảm giá khi kết nối với chúng tôi!</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
