@@ -1,5 +1,5 @@
 // ⚠️ QUAN TRỌNG: Thay YOUR_AFFILIATE_ID bằng Affiliate ID thực của bạn
-const MY_AFFILIATE_ID = '17312070331'; // Thay đổi giá trị này
+const MY_AFFILIATE_ID = '17359670459'; // Thay đổi giá trị này
 
 // Generate affiliate link
 document.getElementById('generateBtn').addEventListener('click', async () => {
